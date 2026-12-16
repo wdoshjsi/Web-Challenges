@@ -41,7 +41,7 @@ This is where it gets interesting for you:
 
 **5. First recon step in bug bounty.** Before you even run ffuf or gobuster, check *robots.txt* + *sitemap.xml*. You get a free partial sitemap of sensitive paths the devs themselves labeled.
 
-## Your Pentest Recon Checklist for robots.txt
+## MY Pentest Recon Checklist for robots.txt
 
 ```bash
 # Step 1 — fetch it
