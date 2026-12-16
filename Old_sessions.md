@@ -100,34 +100,3 @@ Cookie: sessionid=abc123xyz
 When the browser makes another request, the server looks up *abc123xyz* and retrieves the associated session.
 
 **One important distinction:** Cookies aren't necessarily session cookies. Cookies can also store other information, and sessions can be implemented using mechanisms other than cookies.
-
-### 3. Pentester perspective 🔥
-
-Now here's where things get interesting.
-
-If an attacker obtains another user's valid session ID, they may be able to impersonate that user.
-
-This is called **Session Hijacking**.
-
-Other important vulnerabilities to understand:
-
-- Session Fixation
-- Session Hijacking
-- Insecure Session Management
-- Session ID Prediction
-- Session Expiration Issues
-- Missing Session Regeneration
-
-### Quick knowledge check
-
-Suppose:
-
-1.  You successfully log in.
-2.  The server creates session ID *A123*.
-3.  Your browser stores it in a cookie.
-4.  You copy that cookie and give it to another person.
-5.  That person sends a request using your cookie.
-
-**Question:** If the server doesn't have additional protections, what might happen?
-
-And more importantly, whose identity will the server associate with that request?
