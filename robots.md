@@ -54,7 +54,6 @@ curl https://target.com/robots.txt
 
 **Remember:** *robots.txt* tells you where the secrets **might** be. It does NOT protect them. A */admin/* in Disallow means nothing if there's no auth on that route. Your job is to verify. 🎯
 
-Now — back to your HTTP foundations. Before we go further, I still need those three diagnostic answers from our last session: **HTTP request flow**, **HTTP vs HTTPS**, and **what ports are and how they work**. Drop your answers. ⚡
 
 ![robots.txt disallowing /cc6b1.html](images/robots/robots-txt.png)
 
