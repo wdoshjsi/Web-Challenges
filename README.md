@@ -1,2 +1,2 @@
 # Web-Challenges
-This repository was created for my web penetration testing Journey.
+This repository was created to share my web penetration testing Journey.
