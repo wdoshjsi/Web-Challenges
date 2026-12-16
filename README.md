@@ -1,2 +1,6 @@
-# Web-Challenges
-This repository was created to share my web penetration testing Journey.
+# Web Exploitation Notes
+
+- [Insp3ctor](Insp3ctor.md)
+- [Intro to Burp](IntroTOBurp.md)
+- [Old Sessions](Old_sessions.md)
+- [robots.txt](robots.md)
