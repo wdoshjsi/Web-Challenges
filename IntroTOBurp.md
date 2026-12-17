@@ -31,7 +31,7 @@ csrf_token=IjFlZDU0YmM0OGY4NzgyZTc3YjY1MmE3YmU1YjM3M2RjNGRjMjI2MTki.Zmb14Q.m0F_0
 ```
 
 After submitting the registration data you are redirected to a */dashboard* page which wants a 2FA value.  
-Submit any bogus data here.
+Submit any fake data here.
 
 This request looks like this
 
@@ -52,7 +52,7 @@ Cookie: session=.eJwti8sOwiAQAP9lzx6EQhe9afU7CI8lGltooMQY47-7Jt5mJpk3hPv2giNcYAe
 Upgrade-Insecure-Requests: 1
 Priority: u=1
 
-otp=bogus
+otp=faker
 ```
 
 The result is a web page displaying *Invalid OTP*.
