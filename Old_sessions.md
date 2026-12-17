@@ -1,4 +1,4 @@
-# Old Sessions
+# Old Sessions(link:https://learn.cylabacademy.org/library/739?page=1&category=1)
 
 1\. I registered an account.
 
@@ -85,7 +85,7 @@ For example, the server might maintain:
 sessions = {
     "abc123xyz": {
         "user_id": 101,
-        "username": "rafi",
+        "username": "john",
         "authenticated": True
     }
 }
