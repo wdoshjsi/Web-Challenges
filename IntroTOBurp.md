@@ -73,7 +73,7 @@ I used the following request
 Upgrade-Insecure-Requests: 1
 Priority: u=1
 
-bogus=4711
+faker=4711
 ```
 
 And got this reply back
@@ -110,7 +110,7 @@ Cookie: session=.eJwtjMsOgyAURH-lYVsXIA9Jd_0SA3hRIoIBjDFN_723TWc352TmRVxoF3mQpy1
 Upgrade-Insecure-Requests: 1
 Priority: u=0, i
 
-bogus=4711
+faker=4711
 ```
 
 Response:
