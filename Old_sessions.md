@@ -1,5 +1,4 @@
-# Old Sessions(link:https://learn.cylabacademy.org/library/739?page=1&category=1)
-
+# Old Sessions
 1\. I registered an account.
 
 2\. I found a comment called
@@ -100,3 +99,5 @@ Cookie: sessionid=abc123xyz
 When the browser makes another request, the server looks up *abc123xyz* and retrieves the associated session.
 
 **One important distinction:** Cookies aren't necessarily session cookies. Cookies can also store other information, and sessions can be implemented using mechanisms other than cookies.
+(link:https://learn.cylabacademy.org/library/739?page=1&category=1)
+
